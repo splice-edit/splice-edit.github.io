@@ -9,4 +9,4 @@ src/preview.rs decodes FFmpeg BGRA frames and PCM audio through pipes. WinMM buf
 
 
 ## Website and releases
-GitHub Pages serves index.html from the root of main. Both download buttons use releases/latest/download/Splice.exe. Attach the tested Windows x64 binary as Splice.exe to each stable version tag on main and mark the release as latest. On page load, components.js reads the latest release tag and uploaded Splice.exe size from the public GitHub API. If unavailable, the page keeps generic download labels. Verify the download and update the version and SHA-256 in README.md.
+The Pages workflow deploys static assets from main on pushes and release publication or edits. Both download buttons use releases/latest/download/Splice.exe. Attach the tested Windows x64 binary as Splice.exe to each stable version tag on main and mark the release as latest. The workflow reads the latest stable release with its GitHub token and renders version and size into the deployed HTML. Local previews use generic labels. Rerun the workflow after replacing an asset without publishing a release. Verify the download and update the version and SHA-256 in README.md.
