@@ -9,4 +9,4 @@ src/preview.rs decodes FFmpeg BGRA frames and PCM audio through pipes. WinMM buf
 
 
 ## Website and releases
-GitHub Pages serves index.html from the root of main. Use relative links for local previews and the live site. For each release, update the root Splice.exe, the website version and size, and the SHA-256 in README.md.
+GitHub Pages serves index.html from the root of main. Both download buttons use releases/latest/download/Splice.exe. Attach the tested Windows x64 binary as Splice.exe to each stable version tag on main and mark the release as latest. Verify the download, then update the website version and size and the SHA-256 in README.md.

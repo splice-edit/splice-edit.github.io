@@ -1,6 +1,6 @@
 # Splice
 
-[Website and Windows download](https://splice-edit.github.io/)
+[Website](https://splice-edit.github.io/) | [Download for Windows x64](https://github.com/splice-edit/splice-edit.github.io/releases/latest/download/Splice.exe) | [Release notes](https://github.com/splice-edit/splice-edit.github.io/releases/latest)
 
 Splice is a portable video editor for Windows x64. Trim multiple ranges, crop, rotate, flip, and join clips in a single MP4 export.
 

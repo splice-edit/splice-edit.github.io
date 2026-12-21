@@ -10,4 +10,4 @@ Keep codec selection out of the interface. Copy compatible unedited streams, ret
 
 
 ## D-005 Public distribution
-Publish the Rust source, website and Windows executable together on main in splice-edit/splice-edit.github.io. Keep local settings, FFmpeg and build caches out of Git.
+Keep the Rust source and website on main in splice-edit/splice-edit.github.io. Publish Splice.exe as a GitHub Release asset in the same repository. Keep local settings, FFmpeg and build caches out of Git.
