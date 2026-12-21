@@ -1390,7 +1390,7 @@ pub fn start() {
         let hwnd = CreateWindowExW(
             0,
             class,
-            w!("Splice"),
+            w!("Splice Edit"),
             WS_OVERLAPPEDWINDOW,
             CW_USEDEFAULT,
             CW_USEDEFAULT,

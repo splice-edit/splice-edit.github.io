@@ -88,4 +88,4 @@ Each rerun must follow:
 Do not repeatedly rerun unchanged commands hoping for a different result.
 
 ### Commands
-Build with cargo build --release on x64 Windows with the Windows SDK. Copy target/release/Splice.exe to dist before cargo clean. Use cargo test --release -- --include-ignored --test-threads=1 for media changes. The tests use the installed dist engine via a hard link when available and download it otherwise. Use serial execution for the shared test directory.
+Build with cargo build --release on x64 Windows with the Windows SDK. Package target/release/Splice-Edit.exe as Splice-Edit-v<version>.exe in dist and the project root before cargo clean. Use cargo test --release -- --include-ignored --test-threads=1 for media changes. The tests use the installed dist engine via a hard link when available and download it otherwise. Use serial execution for the shared test directory.

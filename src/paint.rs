@@ -933,7 +933,7 @@ impl Canvas<'_> {
         self.logo(x + 23, y + 19);
         let title = match s.modal {
             "settings" => "Settings",
-            "about" => "About Splice",
+            "about" => "About Splice Edit",
             "trust" => "Use a local build",
             "message" if s.exported.is_some() => "Export complete",
             "message" => "Export",
@@ -1103,7 +1103,7 @@ impl Canvas<'_> {
                 self.text(
                     r(x + 24, y + 75, 430, 27),
                     concat!(
-                        "Splice  ",
+                        "Splice Edit  ",
                         env!("CARGO_PKG_VERSION"),
                         "    /    Native Windows x64"
                     ),
@@ -1217,15 +1217,15 @@ impl Canvas<'_> {
         }
         self.solid(r(0, 0, w, 54), self.p.panel);
         self.logo(18, 12);
-        self.text(r(55, 4, 95, 45), "Splice", self.p.ink, 4, false);
+        self.text(r(55, 4, 142, 45), "Splice Edit", self.p.ink, 4, false);
         let footer = h - 29;
         if !has {
             self.welcome(w, h);
             self.button(r(w - 125, 11, 107, 32), "Settings", ("settings", 0), 0)
         } else {
-            self.button(r(143, 11, 113, 32), "Add clips", ("open", 0), 0);
-            self.button(r(271, 11, 82, 32), "Undo", ("undo", 0), 3);
-            self.button(r(355, 11, 82, 32), "Redo", ("redo", 0), 3);
+            self.button(r(202, 11, 113, 32), "Add clips", ("open", 0), 0);
+            self.button(r(330, 11, 82, 32), "Undo", ("undo", 0), 3);
+            self.button(r(414, 11, 82, 32), "Redo", ("redo", 0), 3);
             self.button(r(w - 278, 11, 107, 32), "Settings", ("settings", 0), 3);
             self.button(r(w - 158, 10, 140, 34), "Export MP4", ("save", 0), 1);
             let y = footer - 175;
@@ -1356,15 +1356,15 @@ impl Canvas<'_> {
         if s.busy == "save" {
             self.solid(r(0, footer, (w as f64 * s.progress) as i32, 3), self.accent);
             self.button(
-                r(w - 154, footer + 2, 146, 25),
+                r(w - 184, footer + 2, 176, 25),
                 "Cancel export",
                 ("cancel", 0),
                 2,
             )
         } else {
             self.button(
-                r(w - 154, footer + 2, 146, 25),
-                "About Splice",
+                r(w - 184, footer + 2, 176, 25),
+                "About Splice Edit",
                 ("about", 0),
                 3,
             )

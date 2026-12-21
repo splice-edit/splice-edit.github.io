@@ -1,4 +1,4 @@
-name: Publish Splice website
+name: Publish Splice Edit website
 on:
   push:
     branches: [main]

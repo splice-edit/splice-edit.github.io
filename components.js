@@ -63,7 +63,8 @@ customElements.define('splice-logo', class extends HTMLElement {
 });
 customElements.define('download-link', class extends HTMLElement {
   connectedCallback(){
-    this.innerHTML=`<a class="btn yellow" href="https://github.com/splice-edit/splice-edit.github.io/releases/latest/download/Splice.exe"><svg viewBox="0 0 22 22" fill="currentColor" aria-hidden="true"><path d="M1 1h9v9H1zm11 0h9v9h-9zM1 12h9v9H1zm11 0h9v9h-9z"/></svg>Download for Windows</a>`;
+    this.innerHTML=`<a class="btn yellow" href="https://github.com/splice-edit/splice-edit.github.io/releases/latest"><svg viewBox="0 0 22 22" fill="currentColor" aria-hidden="true"><path d="M1 1h9v9H1zm11 0h9v9h-9zM1 12h9v9H1zm11 0h9v9h-9z"/></svg>Download for Windows</a>`;
+    if (this.dataset.url) this.querySelector('a').href=this.dataset.url;
   }
 });
 customElements.define('feature-tile', class extends HTMLElement {

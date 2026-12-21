@@ -322,6 +322,8 @@ theme-switch button:hover,theme-switch .toggle[aria-expanded=true]{background:va
   theme-switch{margin-right:7px}
   nav{gap:20px;left:45%}
 }
+@media(min-width:761px) and (max-width:1100px){nav{gap:18px;left:46%}}
+@media(max-width:820px){.bar .brand{font-size:21px;gap:6px}}
 @media(max-width:760px){nav{position:static;transform:none;margin-left:auto;gap:14px}}
 @media(max-width:650px){
   nav{position:absolute;left:0}
@@ -329,7 +331,7 @@ theme-switch button:hover,theme-switch .toggle[aria-expanded=true]{background:va
   theme-switch{margin-right:4px}
   #themes{right:-65px}
 }
-@media(max-width:420px){
+@media(max-width:510px){
   .small{padding:10px}
   .small span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
   #menu{margin-left:3px}
@@ -344,3 +346,4 @@ theme-switch button:hover,theme-switch .toggle[aria-expanded=true]{background:va
 #analytics-choice button{flex:1;border:1px solid var(--line);padding:10px;border-radius:10px;font-size:14px;font-weight:560}
 #analytics-choice button:hover{background:var(--line)}
 @media(max-width:480px){footer .brand{width:100%}}
+@media(max-width:360px){.bar .brand{font-size:18px;letter-spacing:-.8px}.bar splice-logo{width:21px}.repo{width:32px}}

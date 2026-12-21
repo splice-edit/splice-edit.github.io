@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Splice — Portable video editor for Windows</title>
-<meta name="description" content="Trim, crop, join and convert videos to MP4 on your Windows PC with Splice. Explore the editor and download the portable app.">
+<title>Splice Edit — Portable video editor for Windows</title>
+<meta name="description" content="Trim, crop, join and convert videos to MP4 on your Windows PC with Splice Edit. Explore the editor and download the portable app.">
 <link rel="icon" href="splice.ico">
 <script>
   // Resolve the saved choice before the stylesheet paints the page.
@@ -21,19 +21,19 @@
   applyTheme();
   systemTheme.addEventListener('change', applyTheme);
 </script>
-<link rel="stylesheet" href="style.css?analytics=1">
+<link rel="stylesheet" href="style.css?v=1.0.0">
 <script defer src="icons.js"></script>
 <script defer src="scene.js"></script>
-<script defer src="components.js?releases=3"></script>
-<script defer src="analytics.js"></script>
+<script defer src="components.js?releases=4"></script>
+<script defer src="analytics.js?v=2"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap bar">
-<a class="brand" href="#top"><splice-logo></splice-logo>Splice</a>
+<a class="brand" href="#top"><splice-logo></splice-logo>Splice Edit</a>
 <button id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="links"><ui-icon name="menu"></ui-icon></button>
 <nav id="links"><a href="#features">Features</a><a href="#formats">Formats</a><a href="#faq">FAQ</a></nav>
-<a class="repo" href="https://github.com/splice-edit/splice-edit.github.io" target="_blank" rel="noopener noreferrer" aria-label="Splice on GitHub" title="Splice on GitHub">
+<a class="repo" href="https://github.com/splice-edit/splice-edit.github.io" target="_blank" rel="noopener noreferrer" aria-label="Splice Edit on GitHub" title="Splice Edit on GitHub">
   <svg aria-hidden="true" width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
 </a>
 <theme-switch></theme-switch>
@@ -59,7 +59,7 @@
 <feature-tile icon="scissors" heading="Trim with precision">Keep multiple ranges from one video. Zoom into the timeline and nudge either end one frame at a time.</feature-tile>
 <feature-tile icon="crop" heading="Frame your shot">Drag a crop box, zoom in for detail, or set exact pixel dimensions. Rotate and flip the frame as needed.</feature-tile>
 <feature-tile icon="combine" heading="Join your clips">Import several videos, rearrange them, and export the selected parts as a single MP4.</feature-tile>
-<feature-tile icon="film" heading="Convert to MP4">Open an older recording or a new camera clip. Splice automatically chooses how to export it.</feature-tile>
+<feature-tile icon="film" heading="Convert to MP4">Open an older recording or a new camera clip. Splice Edit automatically chooses how to export it.</feature-tile>
 <feature-tile icon="sliders-horizontal" heading="Make it yours">Choose light, dark, or system mode. Adjust text size and pick an accent color, including a custom hex value.</feature-tile>
 <feature-tile icon="hard-drive" heading="Edit locally">Keep your footage on your PC. Once FFmpeg is set up, you can edit and export without an internet connection.</feature-tile>
 </div></div></section>
@@ -70,16 +70,16 @@
 <section id="faq" class="band"><div class="wrap split">
 <div><div class="eyebrow">FAQ</div><h2>Before you start</h2></div>
 <div class="questions">
-<faq-item question="Do I need to install anything?">Save Splice.exe in a writable folder and run it. On first launch, Splice downloads FFmpeg into an adjacent ffmpeg_lib folder if it’s missing. Keep the folder with the executable when moving the app.</faq-item>
-<faq-item question="How much space does Splice need?"><span data-size-note></span>Allow roughly 100 MiB for FFmpeg, depending on its version, plus room for exported videos.</faq-item>
-<faq-item question="Will Splice change my original video?">Your source stays intact. Splice suggests a new name ending in _edited.mp4, then _edited_2.mp4 and so on if the name is taken.</faq-item>
-<faq-item question="Can I update FFmpeg myself?">Open About in Splice to see the installed version and check for updates. Automatic updates are optional and off by default.</faq-item>
+<faq-item question="Do I need to install anything?">Save the downloaded executable in a writable folder and run it. On first launch, Splice Edit downloads FFmpeg into an adjacent ffmpeg_lib folder if it’s missing. Keep the folder with the executable when moving the app.</faq-item>
+<faq-item question="How much space does Splice Edit need?"><span data-size-note></span>Allow roughly 100 MiB for FFmpeg, depending on its version, plus room for exported videos.</faq-item>
+<faq-item question="Will Splice Edit change my original video?">Your source stays intact. Splice Edit suggests a new name ending in _edited.mp4, then _edited_2.mp4 and so on if the name is taken.</faq-item>
+<faq-item question="Can I update FFmpeg myself?">Open About in Splice Edit to see the installed version and check for updates. Automatic updates are optional and off by default.</faq-item>
 <faq-item question="Does it work on macOS or Linux?">This release runs on 64-bit x86 Windows PCs. The editor is a native Windows app.</faq-item>
 </div></div></section>
-<section id="download" class="wrap"><div class="banner"><div><div class="eyebrow">Splice for Windows</div><h2>Ready to edit?</h2><p><span data-version>Latest release</span> for Windows x64. The first launch needs internet access to download FFmpeg unless it’s already present.</p></div>
-<div><download-link></download-link><div class="specs">Splice.exe<i></i><span data-size>Portable</span></div></div></div></section>
+<section id="download" class="wrap"><div class="banner"><div><div class="eyebrow">Splice Edit for Windows</div><h2>Ready to edit?</h2><p><span data-version>Latest release</span> for Windows x64. The first launch needs internet access to download FFmpeg unless it’s already present.</p></div>
+<div><download-link></download-link><div class="specs"><span data-filename>Windows x64</span><i></i><span data-size>Portable</span></div></div></div></section>
 </main>
-<footer class="wrap"><a href="#top" class="brand"><splice-logo></splice-logo>Splice</a><button id="privacy" hidden>Privacy settings</button><a class="up" href="#top">Back to top<ui-icon name="arrow-up"></ui-icon></a></footer>
+<footer class="wrap"><a href="#top" class="brand"><splice-logo></splice-logo>Splice Edit</a><button id="privacy" hidden>Privacy settings</button><a class="up" href="#top">Back to top<ui-icon name="arrow-up"></ui-icon></a></footer>
 <aside id="analytics-choice" aria-label="Analytics preferences" hidden>
   <strong>Allow analytics cookies?</strong>
   <p>Google Analytics helps us count visits and download clicks. You can change your choice in Privacy settings. <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses data</a></p>

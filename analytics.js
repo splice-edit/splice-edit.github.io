@@ -57,7 +57,7 @@
     const link = event.target.closest('download-link a');
     if (!active || !link) return;
     gtag('event', 'download_click', {
-      file_name: 'Splice.exe',
+      file_name: link.pathname.split('/').pop(),
       link_url: link.href,
       button_location: link.closest('#download') ? 'banner' : 'hero',
       release_version: document.querySelector('[data-version]').textContent.replace(/^Version /, '')

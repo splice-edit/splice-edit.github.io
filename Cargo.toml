@@ -1,6 +1,6 @@
 [package]
-name = "Splice"
-version = "0.5.6"
+name = "Splice-Edit"
+version = "1.0.0"
 edition = "2024"
 
 [dependencies]
