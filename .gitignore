@@ -1,0 +1,4 @@
+/target
+/ffmpeg_lib/
+/*.WebView2/
+/dist/

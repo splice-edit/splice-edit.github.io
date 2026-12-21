@@ -6,7 +6,16 @@ Splice is a portable video editor for Windows x64. Trim multiple ranges, crop, r
 
 Save Splice.exe in a writable folder. The app downloads FFmpeg on first launch if needed. Keep the ffmpeg_lib folder alongside the executable when moving Splice.
 
-This repository contains the website and the Windows application binary. The desktop application is closed source.
+## Build
+
+Use Rust with the MSVC toolchain and Windows SDK. Run the following from PowerShell.
+
+    cargo build --release
+    .\target\release\Splice.exe
+
+Splice downloads FFmpeg on first use if needed. See docs/TESTING.md for validation and docs/ARCHITECTURE.md for the release process.
+
+Open index.html for an offline preview of the website. GitHub Pages publishes the repository root from main.
 
 ## Release 0.5.6
 
