@@ -21,10 +21,11 @@
   applyTheme();
   systemTheme.addEventListener('change', applyTheme);
 </script>
-<link rel="stylesheet" href="style.css?release=3">
+<link rel="stylesheet" href="style.css?analytics=1">
 <script defer src="icons.js"></script>
 <script defer src="scene.js"></script>
 <script defer src="components.js?releases=3"></script>
+<script defer src="analytics.js"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -78,5 +79,10 @@
 <section id="download" class="wrap"><div class="banner"><div><div class="eyebrow">Splice for Windows</div><h2>Ready to edit?</h2><p><span data-version>Latest release</span> for Windows x64. The first launch needs internet access to download FFmpeg unless it’s already present.</p></div>
 <div><download-link></download-link><div class="specs">Splice.exe<i></i><span data-size>Portable</span></div></div></div></section>
 </main>
-<footer class="wrap"><a href="#top" class="brand"><splice-logo></splice-logo>Splice</a><a class="up" href="#top">Back to top<ui-icon name="arrow-up"></ui-icon></a></footer>
+<footer class="wrap"><a href="#top" class="brand"><splice-logo></splice-logo>Splice</a><button id="privacy" hidden>Privacy settings</button><a class="up" href="#top">Back to top<ui-icon name="arrow-up"></ui-icon></a></footer>
+<aside id="analytics-choice" aria-label="Analytics preferences" hidden>
+  <strong>Allow analytics cookies?</strong>
+  <p>Google Analytics helps us count visits and download clicks. You can change your choice in Privacy settings. <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses data</a></p>
+  <div><button value="no">Decline</button><button value="yes">Allow</button></div>
+</aside>
 </body></html>

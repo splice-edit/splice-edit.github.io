@@ -10,3 +10,6 @@ src/preview.rs decodes FFmpeg BGRA frames and PCM audio through pipes. WinMM buf
 
 ## Website and releases
 The Pages workflow deploys static assets from main on pushes and release publication or edits. Both download buttons use releases/latest/download/Splice.exe. Attach the tested Windows x64 binary as Splice.exe to each stable version tag on main and mark the release as latest. The workflow reads the latest stable release with its GitHub token and renders version and size into the deployed HTML. Local previews use generic labels. Rerun the workflow after replacing an asset without publishing a release. Verify the download and update the version and SHA-256 in README.md.
+
+## Website analytics
+On splice-edit.github.io only, analytics.js loads GA4 after opt-in. The footer reopens preferences. The download_click event records button location and release version. Use the GitHub release asset download_count for downloads. The Windows app has no analytics integration.
