@@ -125,7 +125,7 @@ nav a:hover:after{transform:scaleX(1)}
 .hero{display:grid;grid-template-columns:44% 53%;gap:3%;align-items:center;padding-block:clamp(76px,7.7vw,123px) clamp(90px,8.7vw,136px)}
 .intro{animation:in .72s backwards;isolation:isolate}
 .release{width:fit-content;gap:9px;font-size:13px;font-weight:560;letter-spacing:-.2px;background:#fff1d9;border:1px solid #f3dab0;padding:7px 12px;border-radius:100px;color:#674416}
-.release span{height:7px;width:7px;background:#e68c06;border-radius:100%}
+.release span:first-child{height:7px;width:7px;background:#e68c06;border-radius:100%}
 .release ui-icon{width:14px;transition:transform .3s}
 .release:hover ui-icon{transform:translateX(3px)}
 h1,h2,h3{text-wrap:balance}

@@ -76,10 +76,10 @@ customElements.define('feature-tile', class extends HTMLElement {
 });
 customElements.define('faq-item',class extends HTMLElement {
   connectedCallback(){
-    const answer=this.textContent;
+    const answer=[...this.childNodes];
     this.innerHTML=`<h3><button aria-expanded="false"><span></span>${icon('plus')}</button></h3><div inert><div><p></p></div></div>`;
     this.querySelector('span').textContent=this.getAttribute('question');
-    this.querySelector('p').textContent=answer;
+    this.querySelector('p').append(...answer);
     const btn=this.querySelector('button');
     btn.onclick=()=>{
       const open=btn.getAttribute('aria-expanded')==='false';
@@ -89,6 +89,30 @@ customElements.define('faq-item',class extends HTMLElement {
     };
   }
 });
+// Match the stable release used by both download buttons. Keep generic
+// labels when GitHub is unavailable instead of advertising an older build.
+async function updateReleaseDetails(){
+  try {
+    const response=await fetch('https://api.github.com/repos/splice-edit/splice-edit.github.io/releases/latest',{
+      cache:'no-cache', signal:AbortSignal.timeout(8000)
+    });
+    if(!response.ok) return;
+    const release=await response.json();
+    const asset=release.assets?.find(a=>a.name==='Splice.exe' && a.state==='uploaded');
+    if(!asset || !Number.isSafeInteger(asset.size) || asset.size<=0 || !release.tag_name) return;
+    const version=release.tag_name.replace(/^v(?=\d)/i,'');
+    const size=asset.size>=1048576
+      ? (asset.size/1048576).toFixed(1)+' MiB'
+      : (asset.size/1024).toFixed(1)+' KiB';
+    document.querySelectorAll('[data-version]').forEach(el=>el.textContent='Version '+version);
+    document.querySelectorAll('[data-size]').forEach(el=>el.textContent=size);
+    document.querySelector('[data-size-note]').textContent='Splice.exe is '+size+'. ';
+  } catch {
+    // The download links work independently of this request.
+  }
+}
+updateReleaseDetails();
+
 const menu=document.querySelector('#menu');
 const menuState=open=>{
   menu.setAttribute('aria-expanded',open);

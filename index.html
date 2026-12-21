@@ -21,10 +21,10 @@
   applyTheme();
   systemTheme.addEventListener('change', applyTheme);
 </script>
-<link rel="stylesheet" href="style.css?header=2">
+<link rel="stylesheet" href="style.css?release=3">
 <script defer src="icons.js"></script>
 <script defer src="scene.js"></script>
-<script defer src="components.js?releases=1"></script>
+<script defer src="components.js?releases=2"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -41,11 +41,11 @@
 <main id="main">
 <section class="hero wrap">
 <div class="intro">
-<a href="#download" class="release"><span></span>Version 0.5.6<ui-icon name="arrow-right"></ui-icon></a>
+<a href="#download" class="release"><span></span><span data-version>Latest release</span><ui-icon name="arrow-right"></ui-icon></a>
 <h1>Video editing,<br><span>simplified.<svg viewBox="0 0 425 25" aria-hidden="true" preserveAspectRatio="none"><path d="M4 19Q179 -9 420 10Q424 11 418 17Q194 7 7 25Z"/></svg></span></h1>
 <p>Trim, crop, join, and convert videos in one lightweight, portable editor for Windows.</p>
 <download-link></download-link>
-<div class="specs">Windows x64<i></i>540.5 KiB<i></i>No installer</div>
+<div class="specs">Windows x64<i></i><span data-size>Portable</span><i></i>No installer</div>
 </div>
 <div class="showcase">
 <splice-demo aria-label="Interactive trimming preview"></splice-demo>
@@ -70,13 +70,13 @@
 <div><div class="eyebrow">FAQ</div><h2>Before you start</h2></div>
 <div class="questions">
 <faq-item question="Do I need to install anything?">Save Splice.exe in a writable folder and run it. On first launch, Splice downloads FFmpeg into an adjacent ffmpeg_lib folder if it’s missing. Keep the folder with the executable when moving the app.</faq-item>
-<faq-item question="How much space does Splice need?">The app itself is 540.5 KiB. Allow roughly 100 MiB more for FFmpeg, depending on its version, plus room for exported videos.</faq-item>
+<faq-item question="How much space does Splice need?"><span data-size-note></span>Allow roughly 100 MiB for FFmpeg, depending on its version, plus room for exported videos.</faq-item>
 <faq-item question="Will Splice change my original video?">Your source stays intact. Splice suggests a new name ending in _edited.mp4, then _edited_2.mp4 and so on if the name is taken.</faq-item>
 <faq-item question="Can I update FFmpeg myself?">Open About in Splice to see the installed version and check for updates. Automatic updates are optional and off by default.</faq-item>
 <faq-item question="Does it work on macOS or Linux?">This release runs on 64-bit x86 Windows PCs. The editor is a native Windows app.</faq-item>
 </div></div></section>
-<section id="download" class="wrap"><div class="banner"><div><div class="eyebrow">Splice for Windows</div><h2>Ready to edit?</h2><p>Version 0.5.6 for Windows x64. The first launch needs internet access to download FFmpeg unless it’s already present.</p></div>
-<div><download-link></download-link><div class="specs">Splice.exe<i></i>540.5 KiB</div></div></div></section>
+<section id="download" class="wrap"><div class="banner"><div><div class="eyebrow">Splice for Windows</div><h2>Ready to edit?</h2><p><span data-version>Latest release</span> for Windows x64. The first launch needs internet access to download FFmpeg unless it’s already present.</p></div>
+<div><download-link></download-link><div class="specs">Splice.exe<i></i><span data-size>Portable</span></div></div></div></section>
 </main>
 <footer class="wrap"><a href="#top" class="brand"><splice-logo></splice-logo>Splice</a><a class="up" href="#top">Back to top<ui-icon name="arrow-up"></ui-icon></a></footer>
 </body></html>
