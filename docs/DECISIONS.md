@@ -10,4 +10,4 @@ Keep codec selection out of the interface. Copy compatible unedited streams, ret
 
 
 ## D-005 Public distribution
-Publish the Rust source, website and Windows executable together on main in renadmunna/splice. Keep local settings, FFmpeg and build caches out of Git.
+Publish the Rust source, website and Windows executable together on main in splice-edit/splice-edit.github.io. Keep local settings, FFmpeg and build caches out of Git.
