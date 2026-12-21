@@ -5,8 +5,6 @@ from pathlib import Path
 
 release = json.load(sys.stdin)
 filename = f"Splice-Edit-{release['tag_name']}.exe"
-if release["tag_name"] == "v0.5.6":
-    filename = "Splice.exe"
 asset = next(a for a in release["assets"] if a["name"] == filename and a["state"] == "uploaded")
 url = html.escape(asset["browser_download_url"])
 size = asset["size"]

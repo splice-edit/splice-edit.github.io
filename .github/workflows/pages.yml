@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
   release:
-    types: [published, edited, released]
+    types: [published, edited]
   workflow_dispatch:
 
 permissions:
@@ -32,7 +32,7 @@ jobs:
         run: |
           mkdir public
           cp index.html analytics.js style.css components.js icons.js scene.js splice.ico *-LICENSE.txt public/
-          gh api "repos/$GITHUB_REPOSITORY/releases/latest" | python3 .github/render.py
+          gh api "repos/$GITHUB_REPOSITORY/releases/latest?run=$GITHUB_RUN_ID" | python3 .github/render.py
       - uses: actions/upload-pages-artifact@v4
         with:
           path: public
